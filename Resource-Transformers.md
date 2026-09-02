@@ -6,7 +6,7 @@ Resource Transformers are a utility for programmatically modifying static assets
 # Operations
 All methods below can be found in [`io.github.sianabeeblebrox.specter.Resources`](https://github.com/SianaBeeblebrox/Specter/blob/main/src/main/java/io/github/sianabeeblebrox/specter/Resources.java) and may throw exceptions if something goes wrong.
 
-## `read()`, `write()`, & `delete()`
+## `read()`, `write()`, and `delete()`
 Most methods work with `byte[]`; however, there's overloads for UTF-8 encoded `String`s (or `readString()` since return type can't be overloaded). `write()` will automatically create directories and files as needed and has overloads for appending to existing content instead of overwriting it.
 
 ## `transform()` and `copy()`
