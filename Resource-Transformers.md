@@ -18,6 +18,10 @@ Several built-in mapping helpers are provided on [`io.github.sianabeeblebrox.spe
 + `json()` - allows manipulating JSON data as an object (Map, List, String, Double, etc...) or returning completely new data
 + `image()` - for processing a resource as a `java.awt.image.BufferedImage`
 
+# Compatibility
+Resource Transformers modify an in-memory `java.nio.file.FileSystem` of the zipped JAR contents and should work with programs that also use the `java.nio.file.*` API to load resources. Below is a list of know (in)compatibilities (please help expand):
++ Minecraft Java Edition - works with resources bundled in the JAR, but not those downloaded externally (e.g. [sounds](https://minecraft.wiki/w/Tutorial:Sound_directory))
+
 # Notes
 + The [`Resources`](https://github.com/SianaBeeblebrox/Specter/blob/main/src/main/java/io/github/sianabeeblebrox/specter/Resources.java) class is fully self-contained and can be used independent of the rest of Specter!
 + For more details, see the [Javadoc](https://github.com/SianaBeeblebrox/Specter/blob/main/src/main/java/io/github/sianabeeblebrox/specter/Resources.java).
