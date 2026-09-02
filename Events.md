@@ -11,4 +11,9 @@
   + **Expected Return Value:** None
 
 # Custom Events
-# Canceling Events and Returning Values
+Custom events may be dispatched by calling `Specter.EVENT_BUS.dispatch('event_name', ...args)`.
+
+# Notes
++ Events listeners for an event are run on the thread that called `dispatch()`
++ Adding an event listener using `on()` returns an event listener handle with a `remove()` method that can be used to deregister an event listener
++ For more details, see the [Javadoc](https://github.com/SianaBeeblebrox/Specter/blob/main/src/main/java/io/github/sianabeeblebrox/specter/EventBus.java).
