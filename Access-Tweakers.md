@@ -24,4 +24,4 @@ access '-final com.example.Foo name Ljava.lang.String;'
 + Use single quotes instead of double quotes for Access Tweaker strings to avoid issues with `$` acting as variable interpolation in Groovy.
 + While Access Tweakers can theoretically be added at any time, it's best to do so during mod initialization; adding one after the targeted class has already been loaded may throw an error.
 + Due to a long standing ["bug"](https://issues.apache.org/jira/browse/GROOVY-1875) in Groovy, you may not even need an Access Tweaker to access `private` members.
-+ For more details, see the JavaDoc.
++ For more details, see the [Javadoc](https://github.com/SianaBeeblebrox/Specter/blob/main/src/main/java/io/github/sianabeeblebrox/specter/AccessTweaker.java).
