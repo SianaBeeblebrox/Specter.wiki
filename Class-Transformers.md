@@ -1,5 +1,5 @@
 # Overview
-Class Transformers use [Lenni0451/ClassTransform](https://github.com/Lenni0451/ClassTransform/tree/main) to provide an abstraction around ASM inspired by [SpongePowered/Mixin](https://github.com/SpongePowered/Mixin) that allows manipulating compiled bytecode at runtime.
+Class Transformers use [Lenni0451/ClassTransform](https://github.com/Lenni0451/ClassTransform/tree/main) to provide an abstraction around ASM inspired by [SpongePowered/Mixin](https://github.com/SpongePowered/Mixin) that allows manipulating and injecting into compiled bytecode at runtime.
 
 # Annotations
 
