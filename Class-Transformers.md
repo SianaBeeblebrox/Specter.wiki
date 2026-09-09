@@ -13,7 +13,13 @@ Class Transformers are defined by annotating normal source files using [`io.gith
 
 # Examples
 ```groovy
-
+@Transformer(name='net/minecraft/world/item/Items')
+class AddItems {
+    @Inject(method = '<clinit>', target = @Target('RETURN'))
+    static void clinit() {
+        Specter.EVENT_BUS.dispatch('register_items')
+    }
+}
 ```
 
 # Notes
