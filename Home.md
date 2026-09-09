@@ -5,5 +5,12 @@
 
 Unless otherwise stated, all examples are in Groovy.
 
+<!--
+# FAQ
+## Why the name "Specter"? Why a ghost?
+Because Specter "possesses" JVM programs.
+## Ok, but why a *rainbow* ghost?
+Because it's cute!
+-->
 
 <sub>Specter is not associated with Minecraft, Mojang, or any other third-party programs mentioned.</sub>
