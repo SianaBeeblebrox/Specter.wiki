@@ -1,5 +1,5 @@
 # Overview
-Access Tweakers can be used to change access modifiers on classes, methods, and fields without needed to write full [Class Transformers](../Class-Transformers). Instead of listing them in separate text files (like Forge's Access Transformers and Fabric's Access Wideners), Access Tweakers are included directly in a mod's scripts.
+Access Tweakers can be used to change access modifiers on classes, methods, and fields without needed to write full [Class Transformers](https://github.com/SianaBeeblebrox/Specter/wiki/Class-Transformers). Instead of listing them in separate text files (like Forge's Access Transformers and Fabric's Access Wideners), Access Tweakers are included directly in a mod's scripts.
 
 # Format
 Access Tweakers take the form `<modifiers...> <class> [member] [descriptor]` where
