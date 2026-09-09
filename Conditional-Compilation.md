@@ -2,7 +2,14 @@
 Sometimes, it is beneficial to include parts of a script only under certain conditions (e.g., optional dependencies and differing client/server code). [`io.github.sianabeeblebrox.specter.annotation.Requires`](https://github.com/SianaBeeblebrox/Specter/blob/main/src/main/java/io/github/sianabeeblebrox/specter/annotations/Requires.java)  allows dropping annotated classes and methods at compile time unless a given class exists.
 
 # Examples
-```
+```groovy
+import io.github.sianabeeblebrox.specter.annotations.*
+
+@Requires(name='net.minecraft.client.Minecraft')
+@Transformer(name='net.minecraft.client.Minecraft')
+class ClientOnlyHooks {
+    // ...
+}
 ```
 
 # Notes
