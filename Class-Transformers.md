@@ -13,6 +13,9 @@ Class Transformers are defined by annotating normal source files using [`io.gith
 
 # Examples
 ```groovy
+import io.github.sianabeeblebrox.specter.Specter
+import io.github.sianabeeblebrox.specter.annotations.*
+
 @Transformer(name='net/minecraft/world/item/Items')
 class AddItems {
     @Inject(method = '<clinit>', target = @Target('RETURN'))
