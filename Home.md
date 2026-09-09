@@ -4,4 +4,6 @@
 ---
 
 Unless otherwise stated, all examples are in Groovy.
+
+
 <sub>Specter is not associated with Minecraft, Mojang, or any other third-party programs mentioned.</sub>
