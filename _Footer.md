@@ -1,0 +1,1 @@
+<sub>Specter is not associated with Minecraft, Mojang, or any other third-party programs mentioned.</sub>
