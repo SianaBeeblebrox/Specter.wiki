@@ -50,7 +50,7 @@ Resources.transform(net.minecraft.client.Minecraft, '/data/minecraft/recipe/neth
 })
 ```
 # Compatibility
-Resource Transformers modify an in-memory `java.nio.file.FileSystem` of the zipped JAR contents and should work with programs that also use the `java.nio.file.*` API to load resources. Below is a list of know (in)compatibilities (please help expand):
+Resource Transformers modify an in-memory `java.nio.file.FileSystem` of the zipped JAR contents and should work with programs that also use the `java.nio.file.*` API to load resources. Below is a list of know (in)compatibilities:
 + Minecraft Java Edition - works with resources bundled in the JAR, but not those downloaded externally (e.g. [sounds](https://minecraft.wiki/w/Tutorial:Sound_directory))
 
 # Notes
