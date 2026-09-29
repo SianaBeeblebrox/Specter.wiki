@@ -32,5 +32,5 @@ Specter.EVENT_BUS.dispatch('player_join', player, world)
 + `on()` has an overload that accepts a priority to determine the order in which event listeners are called (smaller integer is higher priority and run first, listeners of the same priority are called in the order they were added).
 + Event listeners can return a value; the first non-null value if any is returned to the calling `dispatch()` and stops execution of further event listeners for this event.
 + Events listeners for an event are run on the thread that called `dispatch()`.
-+ Adding an event listener using `on()` returns an event listener handle with a `remove()` method that can be used to deregister an event listener.
++ Adding an event listener using `on()` returns an event listener handle with a `remove()` method that can be used to deregister the event listener.
 + For more details, see the [Javadoc](https://github.com/SianaBeeblebrox/Specter/blob/main/src/main/java/io/github/sianabeeblebrox/specter/EventBus.java).
