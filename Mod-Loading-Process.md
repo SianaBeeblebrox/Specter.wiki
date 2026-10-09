@@ -12,9 +12,7 @@ Specter recursively searches the `<mods>` folder to discover files (depth-first,
 + All other files (e.g., `README`s, `LICENSE`s, and assets) are ignored.
 
 # Caching
-To improve subsequent start-up times, Specter caches compiled classes in `<mods>/.cache`. Cached files are automatically invalidated if the original file changes\*. Classes loaded from the cache appear as if they were still loaded from their original location (e.g., for `CodeSource#location` and Groovy's `SourceURI`).
-
-*\* Caching relies on file timestamps which may not always update as expected when downloading, unzipping, or moving files. Manually delete the cache if needed.*
+To improve subsequent start-up times, Specter caches compiled classes in `<mods>/.cache`. Cached files are automatically invalidated if the original file changes. Classes loaded from the cache appear as if they were still loaded from their original location (e.g., for `CodeSource#location` and Groovy's `SourceURI`).
 
 # Notes
 + All `*.jar` files are loaded in a first pass before any Groovy files so that scripts can use them.
