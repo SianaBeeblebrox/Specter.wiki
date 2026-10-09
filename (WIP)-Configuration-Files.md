@@ -5,7 +5,7 @@
 [
     /**
      * User's first and last name
-     *&#47;
+     */
     name: 'Jane Doe',
     age: 23,
     details: [
