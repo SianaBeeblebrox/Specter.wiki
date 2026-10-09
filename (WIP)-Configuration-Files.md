@@ -1,5 +1,8 @@
 # Overview
-Specter
+Specter supports reading and writing data and comments with Groovy-based config files via [`io.github.sianabeeblebrox.specter.config.Config`](https://github.com/SianaBeeblebrox/Specter/blob/main/src/main/java/io/github/sianabeeblebrox/specter/config/Config.java).
+
+# Format
+Configuration files should contain a single Groovy expression with an optional doc-comment. Map and list literals not within a different expression are wrapped in [`ConfigMap`](https://github.com/SianaBeeblebrox/Specter/blob/main/src/main/java/io/github/sianabeeblebrox/specter/config/ConfigMap.java) and [`ConfigList`](https://github.com/SianaBeeblebrox/Specter/blob/main/src/main/java/io/github/sianabeeblebrox/specter/config/ConfigList.java) respectively. These wrappers preserve the AST structure of their values unless overwritten. Doc-comments attached to these lists, maps, and map entries are also preserved and can be programmatically manipulated via `setComment(String)` and `getComment()`. Entries in these lists and maps can be assigned a Groovy expression or an arbitrary value. When assigning an expression, it is evaluated to get the new value, and the underlying expression is stored for serialization. When assigning any other value, an attempt is made to create an expression representing it for serialization. Primitives, boxed primitives, enums, records, strings, gstrings, numeric ranges, tuples, maps, and lists are fully supported. Groovy closures are supported if the corresponding source is still available.
 
 # Example
 ```groovy
