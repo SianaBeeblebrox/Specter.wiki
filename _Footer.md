@@ -1,0 +1,1 @@
+<sub>Specter is not associated with any third-party programs mentioned.</sub>
