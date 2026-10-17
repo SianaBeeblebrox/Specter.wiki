@@ -6,10 +6,11 @@
 > [!WARNING]
 > This wiki is a WIP!
 
-Unless otherwise stated, all examples are in Groovy.
-
 <!--
 # FAQ
+## What's with the license? Why is Specter not open source?
+Specter is *source available*
+
 ## Why the name "Specter"? Why a ghost?
 Because Specter "possesses" JVM programs.
 ## Ok, but why a *rainbow* ghost?
