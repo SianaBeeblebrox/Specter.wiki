@@ -1,3 +1,6 @@
+> [!NOTE]
+> This feature only works within Groovy scripts!
+
 # Overview
 Sometimes, it is beneficial to include parts of a script only under certain conditions (e.g., optional dependencies and differing client/server code). [`io.github.sianabeeblebrox.specter.annotation.Requires`](https://github.com/SianaBeeblebrox/Specter/blob/main/src/main/java/io/github/sianabeeblebrox/specter/annotations/Requires.java)  allows dropping annotated classes and methods at compile time unless a given class exists.
 
