@@ -6,6 +6,9 @@ Specter recursively searches the `<mods>` folder to discover files (depth-first,
 + Folders and files starting with a `.` or ending with `*.disabled` are skipped.
 + `*.zip` files directly in `<mods>` (but not subdirectories) are searched as if they were folders. 
 + `*.jar` files are added to the classpath.
+  + Specter's currently running jar is skipped if present.
+  + [Class Transformers](https://github.com/SianaBeeblebrox/Specter/wiki/Class-Transformers) listed in the `Transformer-Classes` attribute of the jar's manifest are loaded (space and/or comma separated).
+  + The static method `run()` is called on classes listed in the `Script-Classes` attribute of the jar's manifest (space and/or comma separated).
 + `*.groovy`, `*.gvy`, `*.gy`, and `*.gsh` files are compiled as Groovy.
   + All annotated [Class Transformers](https://github.com/SianaBeeblebrox/Specter/wiki/Class-Transformers) are loaded.
   + If the top level class is a `groovy.lang.Script` (either explicitly or by having top level statements), it is executed (initialize mods, access tweakers, and event listeners here).
