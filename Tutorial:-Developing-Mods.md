@@ -3,7 +3,7 @@ This tutorial will walk you through creating your first mod with Specter. While 
 
 Specter can be used to mod programs written in languages like Java, Groovy, Scala, Kotlin, and Clojure that run on modern versions of the Java Virtual Machine (JVM). While possible to use any of those same languages to write your mod, this tutorial (and wiki as a whole) use Groovy for the sake of simplicity.
 
-While entirely possible to develop Groovy mods with just a text editor, proper tooling will benefit you in the long run, so the next section will walk you through setting up a development environment.
+Although you can develop Groovy mods with just a text editor, proper tooling will benefit you in the long run, so the next section will walk you through setting up a development environment.
 
 # Setting up a Development Environment
 If you don't have it yet, start by downloading the free community edition of [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) (there's a paid version too, but you don't need it). Next, create a folder somewhere to hold your mod. We'll refer to this folder as `<mods>` going forward.
