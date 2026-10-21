@@ -12,7 +12,7 @@ After that, download the latest release of [Specter](.) and Specter's IntelliJ i
 
 Finally, we must manually change one thing in the project's settings to get proper editor support. With the project open, navigate to `File > Project Settings > Project > SDK` in IntelliJ and select a JVM version compatible with your target program (follow the menu prompts to add a new JDK if needed).
 
-Now you're all set to beginning coding in the next section!
+Now you're all set to beginning coding!
 
 # Writing Some Code
 First, create a text file with the extension `.groovy` in `<mods>`; we'll call it `example_mod.groovy`, but you can pick a different name if you want (limit yourself to characters in `a-zA-Z_` for now). Open it up, and add the following code.
