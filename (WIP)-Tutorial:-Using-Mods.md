@@ -12,8 +12,8 @@ Now that you have Specter installed, it's time to get some mods.
 
 To find mods, check out some of these sources:
 + The [`#showcases`](https://discord.gg/pCPHF287hE) channel on Discord (Managed by the Specter team. No preemptive review, but knowingly bad mods are removed.)
-+ The [`specter`](https://github.com/topics/specter) tag on GitHub (Not managed by the Specter team. No review and may contain some unrelated projects.)
-+ *More links coming soon*
++ The [`specter`](https://github.com/topics/specter) tag on GitHub (Not managed by the Specter team. May contain some unrelated projects. Knowingly malicious projects are theoretically removed by GitHub.)
++ *More links coming soon!*
 
 Once you find a mod you want, download the provided file and place it into `<mods>`. You may need to verify that it's  compatible with the specific program and version you are using. If the mod's description has any other instructions, make sure to follow those too.
 
