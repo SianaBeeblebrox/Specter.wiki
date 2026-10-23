@@ -1,7 +1,7 @@
 # Introduction
 Specter mods are bits of code that can be used to modify, patch, and add on to programs that run on Java. This tutorial will guide you through installing Specter and running mods. If you need help, ask on [Discord](https://discord.gg/pCPHF287hE).
 
-# Installing
+# Installing Specter
 First, create a folder somewhere on your computer to hold mod files. We'll refer to this folder as `<mods>` going forward. After that, download the latest release of [Specter](.) and place the file into `<mods>`. Finally, go to the launcher or terminal command used to run the program you want to modify and add `-javaagent:/path/to/<mods>/Specter.jar=/path/to/<mods>` to the JVM arguments (fill in with the actual file paths on your computer). 
 
 Now that you have Specter installed, it's time to get some mods.
