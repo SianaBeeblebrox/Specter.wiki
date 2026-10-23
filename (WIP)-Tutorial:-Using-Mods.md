@@ -17,4 +17,4 @@ To find mods, check out some of these sources:
 
 Once you find a mod you want, download the provided file and place it into `<mods>`. You may need to verify that it's  compatible with the specific program and version you are using. If the mod's description has any other instructions, make sure to follow those too.
 
-Once you've downloaded the mods you want, go back to your launcher or terminal command and run the target program like you normally would.
+Once you've downloaded the mods you want, you're all set! Go back to your launcher or terminal command and run the target program like you normally would. 🎉 
