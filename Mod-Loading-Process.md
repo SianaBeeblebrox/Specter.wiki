@@ -1,5 +1,5 @@
 > [!WARNING]
-> While functional, the specifics of this feature are still being finalized and may change some.
+> Some parts of the mod loading process maybe subject to change in the near future.  See the open issue [here](https://github.com/SianaBeeblebrox/Specter/issues/2) for planned changes.
 
 # Overview
 Specter recursively searches the `<mods>` folder to discover files (depth-first, lexicographically).
