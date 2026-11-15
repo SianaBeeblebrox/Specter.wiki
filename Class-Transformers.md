@@ -25,6 +25,23 @@ class AddItems {
 }
 ```
 
+```groovy
+// IncreasePistonPushLimit.groovy
+import io.github.sianabeeblebrox.specter.annotations.*
+
+@Requires(name='net.minecraft.world.level.block.piston.PistonStructureResolver')
+@Transformer(name='net.minecraft.world.level.block.piston.PistonStructureResolver')
+class IncreasePistonPushLimit {
+    @Shadow(makeMutable=true)
+    public static int MAX_PUSH_DEPTH = 64
+
+    @ModifyConstant(method='Lnet/minecraft/world/level/block/piston/PistonStructureResolver;addBlockLine(Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)Z', intValue=12)
+    private int getMaxPushDepth() {
+        return MAX_PUSH_DEPTH
+    }
+}
+```
+
 # Notes
 + Most annotations in `io.github.sianabeeblebrox.specter.annotations.*` are aliases for those in `net.lenni0451.classtransform.annotations.*`; however, there are a few differences:
   + Some names were changed to match [SpongePowered/Mixin](https://github.com/SpongePowered/Mixin) or [LlamaLad7/MixinExtras](https://github.com/LlamaLad7/MixinExtras) (`COverride` &rarr; `Overwrite`, `CLocalVariable` &rarr; `Local`).
