@@ -57,6 +57,14 @@ Resources.transform(net.minecraft.client.Minecraft, '/data/minecraft/recipe/neth
 Resources.copy(this.class, 'edition.png', net.minecraft.client.Minecraft, '/assets/minecraft/textures/gui/title/edition.png')
 ```
 
+## Copying a Directory
+<img width="257" height="115" alt="image" src="https://github.com/user-attachments/assets/51f0aec7-e2b8-473d-a8fc-2c95927c032b" />
+
+```groovy
+Resources.copy(this.class, './pack/assets', net.minecraft.client.Minecraft, '/assets')
+```
+
+
 # Compatibility
 Resource Transformers modify an in-memory `java.nio.file.FileSystem` of the zipped JAR contents and should work with programs that also use the `java.nio.file.*` API to load resources. Below is a list of know (in)compatibilities:
 + Minecraft Java Edition - works with resources bundled in the JAR, but not those downloaded externally (e.g. [sounds](https://minecraft.wiki/w/Tutorial:Sound_directory))
